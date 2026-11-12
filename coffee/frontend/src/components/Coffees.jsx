@@ -1,5 +1,6 @@
 import { useState,useEffect } from "react"
 import { useNavigate } from "react-router-dom";
+import Coffee from "./Coffee";
 
 function Coffees() {
 
@@ -26,7 +27,7 @@ function Coffees() {
     <div>
       <h1 className="text-3xl font-bold text-center">Coffees</h1>
       {
-        coffees.map((coffee)=>(<p key={coffee.id}>{coffee.name}<button onClick={()=>modosit(coffee)} className="btn btn-primary">Módosít</button></p>))
+        coffees.map((coffee)=>(<Coffee key={coffee.id} coffee={coffee} getCoffees={getCoffees}/>))
       }
     </div>
   )
