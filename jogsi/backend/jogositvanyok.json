@@ -1,0 +1,70 @@
+{
+  "jogositvanyok": [
+    {
+      "id": "1",
+      "nev": "Kiss Elek",
+      "szuletesiDatum": "2001.01.09",
+      "kategoriak": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ervenyesseg": "2028.01.09"
+    },
+    {
+      "id": "2",
+      "nev": "Kósa Béla",
+      "szuletesiDatum": "2006.04.11",
+      "kategoriak": [
+        "B",
+        "C"
+      ],
+      "ervenyesseg": "2029.04.11"
+    },
+    {
+      "id": "3",
+      "nev": "Nagy Emma",
+      "szuletesiDatum": "1996.10.10",
+      "kategoriak": [
+        "B"
+      ],
+      "ervenyesseg": "2030.10.10"
+    },
+    {
+      "id": "4",
+      "nev": "Pataki Erik",
+      "szuletesiDatum": "1998.08.29",
+      "kategoriak": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "ervenyesseg": "2035.08.29"
+    },
+    {
+      "id": "5",
+      "nev": "Kertész Ede",
+      "szuletesiDatum": "1988.07.14",
+      "kategoriak": [
+        "B",
+        "C",
+        "D"
+      ],
+      "ervenyesseg": "2027.07.14"
+    },
+    {
+      "nev": "Nagy Zénó",
+      "szuletesidatum": "2001.01.01",
+      "kategoriak": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ervenyesseg": "2020.01.01",
+      "id": "v-K7J7SGSzQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
